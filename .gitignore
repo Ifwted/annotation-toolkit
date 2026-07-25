@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Full generated demo output is reproducible via `python src/run_demo.py`;
+# only a few sample images are kept committed (in examples/sample_output/)
+# to show results directly on GitHub without requiring a run.
+examples/images/
+examples/visualized/
+examples/annotations/
